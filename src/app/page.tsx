@@ -17,15 +17,7 @@ export default function Home() {
       return;
     }
 
-    setStatus("Enviando cadastro...");
-
-    console.log({
-      nome,
-      telefone,
-      idade,
-    });
-
-    setStatus("Cadastro enviado com sucesso!");
+    setStatus("Simulação concluída. Nenhum dado foi enviado ou armazenado.");
 
     setNome("");
     setTelefone("");
@@ -41,7 +33,7 @@ export default function Home() {
           <h1>Participe da ação e ajude a comunidade de Olinda</h1>
 
           <p className={styles.description}>
-            Cadastre-se para receber informações sobre as ações do projeto.
+            Protótipo de cadastro de voluntários. Use apenas dados fictícios: nenhuma inscrição real será realizada.
           </p>
         </div>
 
@@ -78,7 +70,7 @@ export default function Home() {
             />
           </label>
 
-          <button type="submit">Enviar cadastro</button>
+          <button type="submit">Simular cadastro</button>
 
           {status && <p className={styles.status}>{status}</p>}
         </form>
